@@ -1,0 +1,6 @@
+const kudoAll = setInterval(() => {
+  document.querySelectorAll('button[title="Give kudos"]').forEach(node => {
+    node.click();
+  });
+  window.scrollBy(0, 1024);
+}, 2000);
